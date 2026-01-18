@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* fonts */
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.font-fira {
+  font-family: "Fira Sans", sans-serif;
+}
+
+/* utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* nav */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+/* logo */
+.logo h1 {
+  color: rgba(14, 14, 14, 1);
+  font-style: Bold;
+  font-size: 32px;
+  font-weight: 700;
+}
+/* button */
+nav > button {
+  color: rgba(0, 106, 80, 1);
+  font-style: SemiBold;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 15px 30px 15px 30px;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 106, 80, 1);
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* humbergur menu */
+.hum-menu {
+  display: none;
+}
+
+/* Mobile devices */
+@media (max-width: 575px) {
+  nav > button {
+    display: none;
+  }
+  .hum-menu {
+    display: block;
+  }
+}
